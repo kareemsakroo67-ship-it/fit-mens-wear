@@ -1,0 +1,6 @@
+:HL["/fit-mens-wear/_next/static/chunks/14amuko8v-3jr.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"boxy-white-tee","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"product","h":96,"c":"$Q2"}]]
+0:{"b":"tLvoKjFvV1SsGPPVeqcib","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
